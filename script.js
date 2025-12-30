@@ -4,7 +4,7 @@
 const CONFIG = {
     // PENTING: Ganti dengan nomor WhatsApp Anda (format: 62xxx tanpa + dan tanpa spasi)
     // Contoh: jika nomor WA Anda 0812-3456-7890, maka isi: '6281234567890'
-    whatsappNumber: '6285250832788', // ISI DENGAN NOMOR WHATSAPP ANDA
+    whatsappNumber: '6281520420911', // ISI DENGAN NOMOR WHATSAPP ANDA
 
     // Pesan default jika tidak ada pesan khusus
     defaultMessage: 'Halo CoroStore! Saya tertarik dengan layanan Anda.'
@@ -267,3 +267,4 @@ function formatCurrency(amount) {
 console.log('CoroStore website loaded successfully!');
 console.log('WhatsApp Number:', CONFIG.whatsappNumber);
 console.log('Remember to update the WhatsApp number in script.js');
+
